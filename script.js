@@ -2,7 +2,7 @@ function kirimData() {
     var nama = document.getElementById("nama").value;
     var wa = document.getElementById("wa").value;
     var jenisKendaraan = document.getElementById("jenisKendaraan").value;
-    var namaKendaraan = document.querySelector("jenisKendaraan");
+    var namaKendaraan = document.getElementById("jenisKendaraan");
     var tanggal = document.getElementById("tanggal").value;
 }
 
@@ -29,8 +29,4 @@ function clearForm() {
     document.getElementById("namaKendaraan").value="";
     document.getElementById("alamat").value="";
 
-    var radioButtons = document.querySelectorAll('input[name="nama"]');
-    for (var i = 0; i < radioButtons.length; i++) {
-        radioButtons[i].checked = false;
-    }
 }
