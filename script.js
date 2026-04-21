@@ -24,9 +24,9 @@ clearForm();
 
 function clearForm() {
     document.getElementById("nama").value="";
-    document.getElementById("noWa").value="";
+    document.getElementById("wa").value="";
     document.getElementById("jenisKendaraan").value="";
     document.getElementById("namaKendaraan").value="";
-    document.getElementById("alamat").value="";
+    document.getElementById("tanggal").value="";
 
 }
