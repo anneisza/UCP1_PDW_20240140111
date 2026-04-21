@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center>
+        <div class="container">
+            <div class="header">
+                <h3>Penyewaan Kendaraan</h3>
+            </div>
+            <form action="">
+                <!-- Input nama | Nama anda -->
+                 <label for="nama">Nama Penyewa</label><br/>
+                 <input 
+                    type="text"
+                    placeholder="Nama anda"
+                    id="nama"
+                 /><br/><br/>
+                <!-- No wa anda-->
+                 <label for="wa">Nomor Whatsapp</label> <br/>
+                 <input 
+                    type="text"
+                    placeholder="+62xxxxxxxxxxx"
+                    id="wa"
+                 /><br/><br/>
+                <!-- jenis kendaraan -- -->
+                 <label for="jenisKendaraan">Jenis Kendaraan</label> <br/>
+                 <select name="jenisKendaraan" id="jenisKendaraan">
+                    <option value="">-- Pilih Kendaraan</option>
+                    <option value="roda2">Roda Dua</option>
+                    <option value="roda4">Roda Empat</option>
+                 </select><br/><br/>
+
+                 <!-- nama kendaraan -->
+                  <label for="namaKendaraan">Nama Kendaraan</label> <br/>
+                 <select name="namaKendaraan" id="namaKendaraan">
+                    <option value="">-- Pilih Kendaraan</option>
+                    <option value="toyota">Toyota Agya</option>
+                    <option value="daihatsu">Daihatsu Ayla</option>
+                    <option value="brio">Honda Brio</option>
+                    <option value="jazz">Honda Jazz</option>
+                    <option value="yaris">Toyota Yaris</option>
+                    <option value="suzuki">Suzuki Baleno Hatchback</option>
+                 </select><br/><br/>
+                <!-- Tanggal -->
+                 <label for="tanggal">Tanggal penyewaan</label><br/>
+                 <input type="date" id="tanggal"/><br/><br/>
+                <!-- Submit -->
+                 <button class="rental" type="submit" onclick="kirimData()">Submit</button>
+                 <a href="index.html"><button class="rental" type="button">Back</button></a>
+            </form>
+        </div>
+    </center>
+    <script src="script.js"></script>
+</body>
+</html>

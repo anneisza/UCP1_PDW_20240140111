@@ -1,0 +1,86 @@
+*, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(151, 147, 143, 0.592);
+
+}
+
+h1 {
+    background-color: rgb(246, 244, 242);
+    padding-top: 20px;
+    padding-bottom: 30px;
+    margin-bottom: 20px;
+}
+
+table {
+    margin-top: 10px;
+    border: 3px solid;
+    border-radius: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.sewa {
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 100px;
+}
+
+.deskripsi {
+    border: 2px solid;
+    margin-left: 230px;
+    margin-right: 230px;
+}
+.pratinjau {
+    padding-top: 30px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* penyewaan */
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(99, 103, 103);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    max-width: 350px;
+    margin: 40px auto;
+    background-color: rgb(234, 223, 225);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.5);
+    text-align: left;
+}
+
+label {
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input[type="text"], select,input[type="date"], textarea {
+    width: 100%;
+}
+
+.rental {
+    width: 100%;
+    background-color: rgb(210, 211, 205);
+    border: 2;
+    border-style:outset;
+    margin-bottom: 10px;
+}
+
+button:hover{
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
